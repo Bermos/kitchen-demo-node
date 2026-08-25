@@ -1,7 +1,7 @@
 const http = require("node:http");
 
 const port = Number(process.env.PORT || 3000);
-const greeting = process.env.GREETING || "Hello from Kitchen";
+const greeting = process.env.GREETING || "Hello from a Kitchen preview";
 const release = process.env.KITCHEN_RELEASE || "unknown";
 const url = process.env.KITCHEN_URL || "unset";
 
